@@ -50,6 +50,11 @@ describe('truncateMarkdown test suite', () => {
       { limit: 25, ellipsis: true },
     ],
     [
+      'a [](url)hello',
+      'a [](url)hel...',
+      { limit: 5, ellipsis: true },
+    ],
+    [
       'a [hyperlink is also truncated](https://google.com) including the link',
       'a [hyperlink is](https://google.com)...',
       { limit: 15, ellipsis: true },
