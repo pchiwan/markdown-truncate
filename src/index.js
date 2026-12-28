@@ -31,7 +31,7 @@ const TRIPLE_BACKTICKS_REGEXP = /(```)(.*?)(```)/gs;
 const BACKTICK_PLACEHOLDER_REGEXP = /BACKTICKPLACEHOLDER/gm;
 const BACKTICK_REGEXP = /(`)(.*?)(`)/gs;
 
-const HYPERLINK = /^\[([^[]+)\]\(([^)]+)\)/;
+const HYPERLINK = /^\[([^[]*)\]\(([^)]+)\)/;
 
 const replaceFormatMarkersWithPlaceholders = text =>
   text
